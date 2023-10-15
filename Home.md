@@ -24,11 +24,12 @@
 
 # Functional requirements
 ## The system presently includes the following functionalities:
-- Adding a new account to the system.
 - Searching for a specific account using their ID.
+- Adding a new account to the system.
 - Modifying specific user information based on their ID.
 - Removing a specific user from the system using their ID.
 
+# Input Validation
 
 # Interface requirements
 # Non-functional requirements
